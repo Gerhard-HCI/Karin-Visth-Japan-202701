@@ -400,7 +400,7 @@
   <div class="hdr-top">
     <div class="hdr-left">
       <div>
-        <div class="hdr-dest">Tokyo · January 2027<span class="hdr-ver" id="hdr-ver">v5</span></div>
+        <div class="hdr-dest">Tokyo · January 2027<span class="hdr-ver" id="hdr-ver">v6</span></div>
         <div class="hdr-hc">Happy Camper</div>
       </div>
     </div>
@@ -492,7 +492,7 @@
    One party: P
 ═══════════════════════════════════════════════════════ */
 var CONFIG = {
-  version: 'v5',
+  version: 'v6',
   tripTitle: 'Tokyo, from the Counter',
   client: 'Karin Visth',
   startDate: '2027-01-12',
@@ -570,21 +570,18 @@ var DAYS = [
         alert:FRAGRANCE }
     ] },
 
-  /* ── DAY 3 · Thu 14 Jan · Ramen · Kurosaki ── */
+  /* ── DAY 3 · Thu 14 Jan · Ramen · Dinner open ── */
   { date:'2027-01-14', dayNum:3, weekday:'Thursday, 14 January', mode:'solo', occasion:null, feature:true,
     fam:{ P:{city:'Tokyo',hotel:'apa'} },
-    headline:'An open day, then a counter in Aoyama',
+    headline:'An open day in Tokyo',
     notes:'The most open day of the week. A good one for Kappabashi without a rush, or for the museums in Ueno.',
     stops:[
       { who:'B', time:'Lunch', type:'restaurant', badge:'Open', status:'pending',
         title:'Ramen for lunch', sub:'No reservation needed',
         notes:'Ramen shops are quick and informal: most sell tickets from a machine by the door, and you leave when you have finished. We will suggest one close to wherever your day takes you.' },
-      { who:'B', time:'Evening', type:'restaurant', badge:'Requested', status:'requested', featured:true, counter:true,
-        title:'Kurosaki', sub:'Dinner · Sushi omakase · Minami-Aoyama',
-        facts:['Sushi omakase','3 guests · counter','17:30 or 20:30, to be confirmed'],
-        q:'Kurosaki', addr:'FPG links Minami-Aoyama B2F, 4-16-15 Minami-Aoyama, Minato-ku, Tokyo 107-0062',
-        notes:'Two floors below street level in Minami-Aoyama, near Omotesando, with a main counter and a second one led by the sous-chef. Small seasonal dishes come between the pieces of sushi, and conversation with the chef is part of the evening. There are two seatings a night; we will confirm yours here.',
-        alert:FRAGRANCE }
+      { who:'B', time:'Evening', type:'restaurant', badge:'Being arranged', status:'pending',
+        title:'Dinner', sub:'We are arranging a table for you',
+        notes:'We are arranging tonight’s dinner and will add the name and the time here as soon as it is settled.' }
     ] },
 
   /* ── DAY 4 · Fri 15 Jan · Toyosu · Mizukami · Kappabashi · Nakano ── */
@@ -672,7 +669,6 @@ var PLACE_IDS = {
   'Haneda Airport':'ChIJ45IxpAtkGGAR3_hG0anDMg0',
   'Tonkatsu Kenshin':'ChIJLbzE-cuNGGARQRJYDZLuGdk',
   'Hakkoku':'ChIJPYBAAuaLGGARTwNCf6ag05s',
-  'Kurosaki':'ChIJZeKfy5qLGGARQQalEwKOSqs',
   'Sushi Mizukami':'ChIJAQB8l2-MGGARdmIv3bkhGyg',
   'Sushi Nakano':'ChIJa9yHuliLGGAR5oWlfGXlwFg',
   'Hakozaki Cho Sumito':'ChIJ6yDKuqSJGGARmzeyDHRbf1k',
@@ -703,7 +699,6 @@ var JA_DIR = {
   'Haneda Airport':{ name:'羽田空港', en:'Haneda Airport', addr:'〒144-0041 東京都大田区羽田空港', tel:'' },
   'Tonkatsu Kenshin':{ name:'とんかつ憲進', en:'Tonkatsu Kenshin · 2nd floor', addr:'〒162-0825 東京都新宿区神楽坂3-1-23 Ami神楽坂 2階', tel:'+81368269862' },
   'Hakkoku':{ name:'はっこく', en:'Hakkoku · 3rd floor', addr:'〒104-0061 東京都中央区銀座6-7-6 ラペビル 3階', tel:'+81362806555' },
-  'Kurosaki':{ name:'くろ﨑', en:'Kurosaki · basement level 2', addr:'〒107-0062 東京都港区南青山4-16-15 FPG links MINAMIAOYAMA 地下2階', tel:'+81364554596' },
   'Sushi Mizukami':{ name:'鮨 みずかみ', en:'Sushi Mizukami', addr:'〒102-0082 東京都千代田区一番町3-8', tel:'+81332300326' },
   'Sushi Nakano':{ name:'仲野', en:'Sushi Nakano', addr:'〒107-0062 東京都港区南青山3-4-12', tel:'+81334232525' },
   'Hakozaki Cho Sumito':{ name:'箱崎町 すみと', en:'Hakozakicho Sumito · basement level 1', addr:'〒103-0015 東京都中央区日本橋箱崎町27-2 渡菊第三ビル 地下1階', tel:'+81335272220' },
