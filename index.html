@@ -400,7 +400,7 @@
   <div class="hdr-top">
     <div class="hdr-left">
       <div>
-        <div class="hdr-dest">Tokyo · January 2027<span class="hdr-ver" id="hdr-ver">v8</span></div>
+        <div class="hdr-dest">Tokyo · January 2027<span class="hdr-ver" id="hdr-ver">v9</span></div>
         <div class="hdr-hc">Happy Camper</div>
       </div>
     </div>
@@ -492,7 +492,7 @@
    One party: P
 ═══════════════════════════════════════════════════════ */
 var CONFIG = {
-  version: 'v8',
+  version: 'v9',
   tripTitle: 'Tokyo, from the Counter',
   client: 'Karin Visth',
   startDate: '2027-01-12',
@@ -635,18 +635,15 @@ var DAYS = [
         alert:FRAGRANCE }
     ] },
 
-  /* ── DAY 6 · Sun 17 Jan · Asanuma · Nakahara · Departure ── */
+  /* ── DAY 6 · Sun 17 Jan · Lunch open · Nakahara · Departure ── */
   { date:'2027-01-17', dayNum:6, weekday:'Sunday, 17 January', mode:'solo', occasion:'Departure', feature:true,
     fam:{ P:{city:'Tokyo',hotel:null} },
-    headline:'Tempura, wagyu and the flight home',
+    headline:'Wagyu over charcoal and the flight home',
     notes:'Check out in the morning and leave your bags at the hotel during lunch. Collect them in the afternoon and bring them to dinner, because you go straight to the airport from there.',
     stops:[
-      { who:'B', time:'12:00', type:'restaurant', badge:'Requested', status:'requested', featured:true, counter:true,
-        title:'Tempura Asanuma', sub:'Lunch · Tempura omakase · Nihonbashi',
-        facts:['Tempura omakase','3 guests · counter','6th floor'],
-        q:'Tempura Asanuma', addr:'2-10-11 Nihonbashi 6F, Chuo-ku, Tokyo 103-0027',
-        notes:'Chef Tsutomu Asanuma cooks for eight guests at a time, and everyone starts together. The batter is crisp and light, and each vegetable and fish is treated differently: the aubergine, crisp outside and almost liquid within, is the piece people talk about. Seen from a counter seat, the timing of the oil is a lesson of its own.',
-        alert:FRAGRANCE },
+      { who:'B', time:'Lunch', type:'restaurant', badge:'Being arranged', status:'pending',
+        title:'Lunch', sub:'We are arranging a table for you',
+        notes:'We are arranging today’s lunch and will add the name and the time here as soon as it is settled.' },
       { who:'B', time:'17:00', type:'restaurant', badge:'Confirmed', status:'confirmed', featured:true,
         title:'Sumibi Yakiniku Nakahara', sub:'Dinner · Wagyu over charcoal · Ichigaya',
         facts:['Wagyu yakiniku','3 guests · counter','17:00 seating · 9th floor'],
@@ -677,7 +674,6 @@ var PLACE_IDS = {
   'Sushi Nakano':'ChIJa9yHuliLGGAR5oWlfGXlwFg',
   'Hakozaki Cho Sumito':'ChIJ6yDKuqSJGGARmzeyDHRbf1k',
   'Kagurazaka Ishikawa':'ChIJa0WEW1qMGGARPztXG-uvYjI',
-  'Tempura Asanuma':'ChIJ5XMPiEmJGGARxY9sDd3BhOM',
   'Sumibi Yakiniku Nakahara':'ChIJmVnECGGMGGARtOVsV8yziLo',
   'Toyosu Market':'ChIJW4-7z_iJGGAR3DNQUg6tv9Y',
   'Kappabashi Kitchen Supply Town':'ChIJXYV-6JWOGGAR85vIZbM1RCE',
@@ -708,7 +704,6 @@ var JA_DIR = {
   'Sushi Nakano':{ name:'仲野', en:'Sushi Nakano', addr:'〒107-0062 東京都港区南青山3-4-12', tel:'+81334232525' },
   'Hakozaki Cho Sumito':{ name:'箱崎町 すみと', en:'Hakozakicho Sumito · basement level 1', addr:'〒103-0015 東京都中央区日本橋箱崎町27-2 渡菊第三ビル 地下1階', tel:'+81335272220' },
   'Kagurazaka Ishikawa':{ name:'神楽坂 石かわ', en:'Kagurazaka Ishikawa · 1st floor', addr:'〒162-0825 東京都新宿区神楽坂5-37 高村ビル1階', tel:'+81352250173' },
-  'Tempura Asanuma':{ name:'天ぷら 浅沼', en:'Tempura Asanuma · 6th floor', addr:'〒103-0027 東京都中央区日本橋2-10-11 6階', tel:'' },
   'Sumibi Yakiniku Nakahara':{ name:'炭火焼肉 なかはら', en:'Sumibi Yakiniku Nakahara · 9th floor', addr:'〒102-0085 東京都千代田区六番町4-3 GEMS市ヶ谷 9階', tel:'' },
   'Toyosu Market':{ name:'豊洲市場', en:'Toyosu Market', addr:'〒135-0061 東京都江東区豊洲6-6-1', tel:'' },
   'Kappabashi Kitchen Supply Town':{ name:'かっぱ橋道具街', en:'Kappabashi kitchen street', addr:'〒110-0036 東京都台東区松が谷3-18-2', tel:'' }
